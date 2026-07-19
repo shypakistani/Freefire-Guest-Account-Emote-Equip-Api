@@ -1,8 +1,3 @@
-#RIZER EMOTE EQUIP
-#EQUIPS HI EMOTE FOR GUEST IDS
-# MADE BY RIZER
-# FUCK YOU IF YOU TAKE MY CREDIT
-# LEAK_OB53
 import base64
 import json
 import requests
@@ -50,8 +45,8 @@ BASE_HEADERS = {
     "X-Unity-Version": "2018.4.11f1",
 }
 
-OWNER_SIGNATURE = " made by RIZERx64✅"
-MADE_BY_SIGNATURE = "RIZER🌃🆗"
+OWNER_SIGNATURE = " made by PakTcpBots✅"
+MADE_BY_SIGNATURE = "PakTcpBots"
 
 OAUTH_URL = "https://100067.connect.garena.com/oauth/guest/token/grant"
 MAJOR_LOGIN_URL = "https://loginbp.ggblueshark.com/MajorLogin"
