@@ -29,14 +29,6 @@ REGION_SERVER_MAP = {
     "IND": "https://client.ind.freefiremobile.com",
     "PK": "https://clientbp.ppmainecoonghj.com",
     "ME": "https://clientbp.ppmainecoonghj.com",
-    "VN": "https://clientbp.ggpolarbear.com",
-    "SG": "https://clientbp.ggpolarbear.com",
-    "ID": "https://clientbp.ggpolarbear.com",
-    "TH": "https://clientbp.ggpolarbear.com",
-    "BR": "https://client.us.freefiremobile.com",
-    "NA": "https://client.us.freefiremobile.com",
-    "US": "https://client.us.freefiremobile.com",
-    "RU": "https://clientbp.ggpolarbear.com",
 }
 
 BASE_HEADERS = {
