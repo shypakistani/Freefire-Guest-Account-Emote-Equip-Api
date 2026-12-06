@@ -29,6 +29,7 @@ REGION_SERVER_MAP = {
     "IND": "https://client.ind.freefiremobile.com",
     "PK": "https://clientbp.ppmainecoonghj.com",
     "ME": "https://clientbp.ppmainecoonghj.com",
+    "SG": "https://clientbp.ppmainecoonghj.com",
 }
 
 BASE_HEADERS = {
